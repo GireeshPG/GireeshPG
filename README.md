@@ -1,46 +1,39 @@
-# Hi, I'm P. G. Gireesh
+<div align="center">
 
-**DevOps & Platform Operations Engineer** · Bengaluru, India  
-I turn manual Linux administration into repeatable automation, keep servers observable, and build hands-on infrastructure labs.
+<!-- Header Wave Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=200&section=header&text=P.%20G.%20Gireesh&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=DevOps%20%26%20Platform%20Operations%20Engineer&descSize=20&descAlignY=60&animation=fadeIn" alt="P. G. Gireesh Header Banner" width="100%" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-p--g--gireesh-0A66C2?style=flat-square)](https://www.linkedin.com/in/p-g-gireesh-150b06231/)
-[![Email](https://img.shields.io/badge/Email-p.g.gireesh22%40gmail.com-D14836?style=flat-square)](mailto:p.g.gireesh22@gmail.com)
-![Status](https://img.shields.io/badge/Open%20to%20Roles-DevOps%20%7C%20Platform%20Ops-2EA44F?style=flat-square)
+<!-- Animated Terminal Tagline -->
+<a href="https://github.com/GireeshPG">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=640&lines=Turning+manual+Linux+ops+into+Ansible+playbooks;Automating+multi-node+Vagrant+%26+VirtualBox+labs;Monitoring+server+health+with+Bash+%7C+AWS+%7C+Docker;Open+to+DevOps+%26+Platform+Ops+roles" alt="Animated DevOps Tagline" />
+</a>
 
----
+<br />
 
-### Core Stack
+<!-- Quick Action Buttons -->
+<p>
+  <a href="https://www.linkedin.com/in/p-g-gireesh-150b06231/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:p.g.gireesh22@gmail.com">
+    <img src="https://img.shields.io/badge/Email-p.g.gireesh22%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Roles-16A34A?style=for-the-badge" alt="Open to Roles" />
+</p>
 
-| Category | Tools & Technologies |
-| :--- | :--- |
-| **OS & Virtualization** | Linux (Ubuntu 22.04), Vagrant, Oracle VirtualBox |
-| **Automation & Middleware** | Ansible, Bash Scripting, Apache Tomcat 11 |
-| **Cloud & Containers** | AWS (IAM, EC2), Docker |
-| **Code & Version Control** | Git, GitHub, Python, Java, SQL |
-
-*Currently deepening:* AWS VPC & networking, Terraform, CI/CD pipelines, Kubernetes, and observability.
-
----
-
-### Featured Hands-On Work
-
-- **Multi-Node Infrastructure Automation Lab** (`Vagrant` · `VirtualBox` · `Ansible` · `Ubuntu 22.04`)  
-  Automated provisioning across a 3-node cluster (`192.168.56.11`–`192.168.56.13`) with passwordless SSH and idempotent Ansible playbooks for user and `sudoers` management, OpenJDK 21 and Git setup, file distribution, and Apache Tomcat 11 deployment.
-- **Linux Server Health Monitoring & Alerting Script** (`Bash` · `top` · `free` · `df` · `uptime` · `ps`)  
-  Tracks CPU, memory, and disk utilization against thresholds and outputs structured terminal health reports for faster troubleshooting.
-- **Movie Review REST API** (`Java` · `Spring Boot`)  
-  Authenticated CRUD REST controller (`ReviewController`) for creating, updating, deleting, and retrieving movie reviews—practical grounding on the application side of DevOps.
+</div>
 
 ---
 
-### Education & Certifications
+### `whoami.yml`
 
-- **B.Tech in Computer Science & Engineering** — Sathyabama University (2020–2024) · CGPA: 8.5
-- **HackerRank Certifications** — Python · SQL · Java
-
----
-
-### Get in Touch
-
-Open to full-time **DevOps Engineer**, **Platform Operations**, and **Linux/Cloud Support** roles.  
-Reach me at **[p.g.gireesh22@gmail.com](mailto:p.g.gireesh22@gmail.com)** or on **[LinkedIn](https://www.linkedin.com/in/p-g-gireesh-150b06231/)**.
+```yaml
+name: P. G. Gireesh
+location: Bengaluru, India
+target_roles: [DevOps Engineer, Platform Operations, Linux & Cloud Support]
+education: B.Tech CSE — Sathyabama University (2020–2024 | 8.5 CGPA)
+certifications:
+  - HackerRank: Python
+  - HackerRank: SQL
+  - HackerRank: Java
+mission: Replace fragile manual server setup with repeatable, observable automation.
