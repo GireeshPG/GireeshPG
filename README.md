@@ -1,12 +1,7 @@
 <div align="center">
 
-<h1>P. G. Gireesh</h1>
-
-<p>
-  <img src="https://img.shields.io/badge/DevOps_Engineer-0F172A?style=flat-square" alt="DevOps Engineer" />
-  <img src="https://img.shields.io/badge/Platform_Operations-1D4ED8?style=flat-square" alt="Platform Operations" />
-  <img src="https://img.shields.io/badge/Bengaluru,_India-06B6D4?style=flat-square" alt="Bengaluru, India" />
-</p>
+<!-- Header Banner (local SVG) -->
+<img src="./banner.svg" alt="P. G. Gireesh Header Banner" width="100%" />
 
 <!-- Animated Terminal Tagline -->
 <a href="https://github.com/GireeshPG"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=640&lines=Turning+manual+Linux+ops+into+Ansible+playbooks;Automating+multi-node+Vagrant+%26+VirtualBox+labs;Monitoring+server+health+with+Bash+%7C+AWS+%7C+Docker;Open+to+DevOps+%26+Platform+Ops+roles" alt="Animated DevOps Tagline" /></a>
@@ -21,7 +16,6 @@
 </p>
 
 </div>
-
 ---
 
 ### `whoami.yml`
