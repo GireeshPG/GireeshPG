@@ -49,3 +49,4 @@ mission: Replace fragile manual server setup with repeatable, observable automat
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Ubuntu 22.04](https://img.shields.io/badge/Ubuntu_22.04-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 ![Ansible](https://shields.io)
+
